@@ -1,11 +1,9 @@
 class MyCircularQueue:
-
     def __init__(self, k: int):
         self.capacity=k
         self.q=[0]*self.capacity
         self.front=self.rear=0
         self.size=0
-
     def enQueue(self, value: int) -> bool:
         if self.isFull():
             return False
